@@ -3,11 +3,10 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>CopyShine Investments – Smart Wealth Growth</title>
-    <!-- Google Fonts for a modern look -->
+    <title>CopyShine Investments</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&display=swap" rel="stylesheet" />
     <style>
         * {
             margin: 0;
@@ -17,16 +16,19 @@
 
         body {
             font-family: 'Inter', sans-serif;
-            background: #fafbfc;
-            color: #1a1a2e;
+            background: #f8f9fa;
+            color: #1e1e2a;
             line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
         }
 
-        /* ----- Container & Layout ----- */
         .container {
-            max-width: 1200px;
+            max-width: 1000px;
             margin: 0 auto;
             padding: 0 24px;
+            flex: 1;
         }
 
         /* ----- Navigation ----- */
@@ -34,233 +36,157 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 20px 0;
-            flex-wrap: wrap;
+            padding: 24px 0;
+            border-bottom: 1px solid #e9ecef;
         }
 
         .logo {
-            font-size: 1.8rem;
-            font-weight: 800;
-            color: #1a1a2e;
+            font-size: 1.6rem;
+            font-weight: 700;
             letter-spacing: -0.5px;
+            color: #1e1e2a;
         }
         .logo span {
-            color: #e94560;
+            color: #b22234; /* muted, professional red */
         }
 
         .nav-links {
             display: flex;
-            gap: 32px;
+            gap: 28px;
             list-style: none;
         }
         .nav-links a {
             text-decoration: none;
-            color: #1a1a2e;
-            font-weight: 600;
+            color: #4a4a5a;
+            font-weight: 500;
+            font-size: 0.95rem;
             transition: color 0.2s;
         }
         .nav-links a:hover {
-            color: #e94560;
+            color: #b22234;
         }
 
-        /* ----- Buttons ----- */
-        .btn {
-            display: inline-block;
-            background: #e94560;
-            color: #fff;
-            padding: 12px 32px;
-            border-radius: 50px;
-            font-weight: 700;
-            text-decoration: none;
-            border: none;
-            cursor: pointer;
-            transition: background 0.3s, transform 0.1s;
-        }
-        .btn:hover {
-            background: #c73652;
-            transform: scale(1.02);
-        }
-        .btn-outline {
-            background: transparent;
-            color: #1a1a2e;
-            border: 2px solid #1a1a2e;
-        }
-        .btn-outline:hover {
-            background: #1a1a2e;
-            color: #fff;
-        }
-
-        /* ----- Hero ----- */
+        /* ----- Hero / Main ----- */
         .hero {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 60px;
-            padding: 60px 0 80px;
-            flex-wrap: wrap;
-        }
-        .hero-content {
-            flex: 1 1 45%;
-        }
-        .hero-content h1 {
-            font-size: 3.2rem;
-            font-weight: 800;
-            line-height: 1.15;
-            margin-bottom: 20px;
-            letter-spacing: -1px;
-        }
-        .hero-content h1 span {
-            color: #e94560;
-        }
-        .hero-content p {
-            font-size: 1.2rem;
-            color: #4a4a5a;
-            margin-bottom: 32px;
-            max-width: 500px;
-        }
-        .hero-buttons {
-            display: flex;
-            gap: 16px;
-            flex-wrap: wrap;
+            padding: 60px 0 40px;
+            max-width: 720px;
         }
 
-        .hero-image {
-            flex: 1 1 45%;
-            background: linear-gradient(135deg, #1a1a2e, #16213e);
-            border-radius: 24px;
-            padding: 40px 30px;
-            color: #fff;
-            min-height: 280px;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
-        }
-        .hero-image h2 {
-            font-size: 2rem;
-            font-weight: 700;
-            margin-bottom: 12px;
-        }
-        .hero-image .stat {
-            font-size: 1.1rem;
-            opacity: 0.9;
-            margin-top: 8px;
-        }
-        .hero-image .highlight {
-            color: #f9a826;
-            font-weight: 700;
-        }
-
-        /* ----- Services ----- */
-        .section-title {
-            font-size: 2.4rem;
-            font-weight: 800;
-            text-align: center;
-            margin-bottom: 12px;
-        }
-        .section-sub {
-            text-align: center;
-            color: #4a4a5a;
-            font-size: 1.1rem;
-            margin-bottom: 48px;
-        }
-
-        .services-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 32px;
-            padding-bottom: 60px;
-        }
-        .service-card {
-            background: #fff;
-            padding: 32px 24px;
-            border-radius: 20px;
-            box-shadow: 0 8px 24px rgba(0,0,0,0.06);
-            transition: transform 0.25s, box-shadow 0.25s;
-            border: 1px solid #f0f0f0;
-        }
-        .service-card:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 16px 40px rgba(0,0,0,0.10);
-        }
-        .service-card .icon {
+        .hero h1 {
             font-size: 2.8rem;
+            font-weight: 700;
+            letter-spacing: -1px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero .tagline {
+            font-size: 1.2rem;
+            font-weight: 400;
+            color: #4a4a5a;
             margin-bottom: 16px;
         }
-        .service-card h3 {
-            font-size: 1.4rem;
-            margin-bottom: 10px;
-        }
-        .service-card p {
-            color: #4a4a5a;
+
+        .hero p {
+            font-size: 1rem;
+            color: #5a5a6a;
+            margin-bottom: 32px;
         }
 
-        /* ----- About / CTA ----- */
-        .cta-section {
-            background: #1a1a2e;
+        .btn {
+            display: inline-block;
+            background: #1e1e2a;
             color: #fff;
-            border-radius: 32px;
-            padding: 60px 48px;
-            margin: 40px 0 60px;
-            text-align: center;
+            padding: 10px 28px;
+            border-radius: 40px;
+            font-weight: 500;
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: background 0.2s;
         }
-        .cta-section h2 {
-            font-size: 2.4rem;
-            font-weight: 800;
+        .btn:hover {
+            background: #b22234;
         }
-        .cta-section p {
-            font-size: 1.1rem;
-            opacity: 0.85;
-            margin: 16px auto 32px;
-            max-width: 600px;
+
+        .btn-outline {
+            background: transparent;
+            color: #1e1e2a;
+            border: 1.5px solid #d0d0d8;
+            margin-left: 12px;
         }
-        .cta-section .btn {
-            background: #f9a826;
-            color: #1a1a2e;
+        .btn-outline:hover {
+            border-color: #b22234;
+            background: transparent;
+            color: #b22234;
         }
-        .cta-section .btn:hover {
-            background: #f0b84d;
+
+        /* ----- Simple Focus Areas (no metrics) ----- */
+        .focus {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 32px;
+            margin: 40px 0 50px;
+            padding-top: 30px;
+            border-top: 1px solid #e9ecef;
+        }
+
+        .focus-item h3 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 6px;
+            color: #1e1e2a;
+        }
+        .focus-item p {
+            font-size: 0.92rem;
+            color: #5a5a6a;
+            margin: 0;
         }
 
         /* ----- Footer ----- */
         footer {
-            text-align: center;
-            padding: 32px 0 40px;
-            border-top: 1px solid #eaeaea;
+            border-top: 1px solid #e9ecef;
+            padding: 28px 0;
+            margin-top: 20px;
             color: #6b6b7a;
-            font-size: 0.95rem;
-        }
-        footer a {
-            color: #1a1a2e;
-            text-decoration: none;
-            font-weight: 600;
-        }
-        footer a:hover {
-            color: #e94560;
+            font-size: 0.9rem;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
         }
 
-        /* ----- Responsive ----- */
-        @media (max-width: 768px) {
+        footer a {
+            color: #1e1e2a;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        footer a:hover {
+            color: #b22234;
+        }
+
+        .disclaimer {
+            font-size: 0.75rem;
+            color: #8a8a9a;
+            margin-top: 8px;
+            width: 100%;
+        }
+
+        @media (max-width: 640px) {
             nav {
                 flex-direction: column;
-                gap: 16px;
+                gap: 12px;
+                align-items: flex-start;
             }
-            .hero {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .btn-outline {
+                margin-left: 0;
+                margin-top: 10px;
+            }
+            footer {
                 flex-direction: column;
-                padding: 30px 0 40px;
-            }
-            .hero-content h1 {
-                font-size: 2.4rem;
-            }
-            .hero-image {
-                min-height: 200px;
-                padding: 28px 20px;
-            }
-            .cta-section {
-                padding: 40px 24px;
-            }
-            .cta-section h2 {
-                font-size: 1.8rem;
+                text-align: center;
             }
         }
     </style>
@@ -269,79 +195,62 @@
 
     <div class="container">
 
-        <!-- ===== NAVIGATION ===== -->
+        <!-- ===== NAV ===== -->
         <nav>
             <div class="logo">Copy<span>Shine</span></div>
             <ul class="nav-links">
                 <li><a href="#">Home</a></li>
-                <li><a href="#services">Services</a></li>
                 <li><a href="#about">About</a></li>
-                <li><a href="#contact" class="btn" style="padding: 8px 20px; font-size: 0.9rem;">Contact</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
 
         <!-- ===== HERO ===== -->
-        <section class="hero">
-            <div class="hero-content">
-                <h1>Grow your wealth with <span>smart</span> investments</h1>
-                <p>CopyShine Investments helps you build a diversified portfolio with ethical, data‑driven strategies tailored to your goals.</p>
-                <div class="hero-buttons">
-                    <a href="#" class="btn">Start Investing</a>
-                    <a href="#" class="btn btn-outline">Learn More</a>
-                </div>
-            </div>
-            <div class="hero-image">
-                <h2>📈 12.4%</h2>
-                <p>Average annual return since 2020</p>
-                <div class="stat">✅ <span class="highlight">500+</span> satisfied clients</div>
+        <section class="hero" id="about">
+            <p class="tagline">Financial guidance, plain and simple.</p>
+            <h1>CopyShine Investments</h1>
+            <p>
+                We offer thoughtful financial guidance for individuals and small businesses. 
+                Our approach is straightforward: we take the time to understand your situation, 
+                explain your options clearly, and help you make informed decisions—without 
+                unnecessary jargon or overblown promises.
+            </p>
+            <div>
+                <a href="#contact" class="btn">Get in touch</a>
+                <a href="#" class="btn btn-outline">Learn more</a>
             </div>
         </section>
 
-        <!-- ===== SERVICES ===== -->
-        <h2 id="services" class="section-title">What we offer</h2>
-        <p class="section-sub">Tailored financial solutions for every stage of your journey</p>
-
-        <div class="services-grid">
-            <div class="service-card">
-                <div class="icon">📊</div>
-                <h3>Portfolio Management</h3>
-                <p>Active, professionally managed portfolios rebalanced monthly to maximize risk‑adjusted returns.</p>
+        <!-- ===== FOCUS AREAS (neutral, honest) ===== -->
+        <div class="focus">
+            <div class="focus-item">
+                <h3>📍 Clarity</h3>
+                <p>We break down complex topics so you always know where you stand.</p>
             </div>
-            <div class="service-card">
-                <div class="icon">🌱</div>
-                <h3>Ethical Investing</h3>
-                <p>ESG‑focused funds that align with your values without compromising on performance.</p>
+            <div class="focus-item">
+                <h3>🗺️ Strategy</h3>
+                <p>We help you map out a long-term path that fits your personal goals.</p>
             </div>
-            <div class="service-card">
-                <div class="icon">🧠</div>
-                <h3>Retirement Planning</h3>
-                <p>Long‑term strategies to ensure you retire comfortably, with tax‑efficient growth.</p>
-            </div>
-            <div class="service-card">
-                <div class="icon">💡</div>
-                <h3>Financial Coaching</h3>
-                <p>One‑on‑one sessions to help you understand markets, risk, and build confidence.</p>
+            <div class="focus-item">
+                <h3>🤝 Partnership</h3>
+                <p>We're here to answer questions and adjust course as life changes.</p>
             </div>
         </div>
 
-        <!-- ===== ABOUT / CTA ===== -->
-        <section id="about" class="cta-section">
-            <h2>Ready to take control of your future?</h2>
-            <p>Whether you're just starting out or scaling up, we provide the clarity and tools you need.</p>
-            <a href="#" class="btn">Book a free consultation</a>
-        </section>
-
         <!-- ===== FOOTER ===== -->
         <footer id="contact">
-            <p>
-                &copy; 2026 <a href="#">CopyShine Investments</a> &mdash; 
-                Built with 💙 &middot; 
-                <a href="#">Privacy</a> &middot; 
-                <a href="#">Terms</a>
-            </p>
-            <p style="margin-top: 6px; font-size: 0.85rem;">
-                📧 hello@copyshineinvestments.tech &nbsp;|&nbsp; 📞 +1 (800) 555‑0234
-            </p>
+            <div>
+                <strong>CopyShine Investments</strong><br />
+                📧 hello@copyshineinvestments.tech<br />
+                📞 +1 (800) 555‑0234
+            </div>
+            <div style="text-align: right;">
+                &copy; 2026 CopyShine Investments
+                <div class="disclaimer">
+                    This site is for informational purposes only. 
+                    Nothing herein constitutes financial advice.
+                </div>
+            </div>
         </footer>
 
     </div>
